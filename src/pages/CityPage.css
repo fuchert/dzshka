@@ -1,0 +1,203 @@
+.cityPage {
+  background: #fff;
+}
+
+.cityHero {
+  padding: 0;
+  color: #fff;
+  border-radius: 30px;
+  margin: 30px;
+  overflow: visible; 
+
+  height: 800px; 
+  margin-bottom: 150px; 
+  
+  position: relative;
+  z-index: 1;
+}
+
+.cityHeroInner {
+  position: relative;
+
+  padding: 60px 0  0 30px;
+  max-width: 1920px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.cityTitle {
+  font-size: 96px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  margin-top: 140px;
+  text-align: center;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+.cityContent {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: space-between; 
+  width: 100%; 
+  max-width: 1280px; 
+  margin: 0 auto; 
+}
+
+.placesSection {
+  width: 815px;
+  height: 493px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  padding: 18px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  transform: translateY(100px);
+  position: relative;
+  z-index: 10;
+  
+}
+
+.placesTitle {
+  font-size: 32px;
+  font-weight: 600;
+  color: #999;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.placesSlider {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeCard {
+  flex-shrink: 0;
+  width: 260px;
+  height: 264px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.placeImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sliderDots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.dot {
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  background: #8BDBC0;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #4DA184;
+}
+
+.buyBtn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 130px;
+  padding: 13px 46px;
+  background: #8DD3BB;
+  color: #000;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-transform: lowercase;
+}
+
+.buyBtn:hover {
+  background: #7bc4ad;
+  transform: translateY(-2px);
+}
+
+.relatedCities {
+  width: 389px;
+  height: 122px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex-shrink: 0;
+  align-items:stretch ;
+}
+
+.relatedCard {
+  background: #fff;
+  border-radius: 20px;
+  padding: 16px;
+  text-decoration: none;
+  display: flex;
+  gap: 16px;
+  transition: all 0.3s;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.relatedCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.relatedImg {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+
+.relatedInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.relatedTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.relatedTags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.relatedTags span {
+  font-size: 14px;
+  color: #666;
+}
+
+.relatedTags span:not(:last-child)::after {
+  content: '•';
+  margin-left: 6px;
+  color: #ccc;
+}
+

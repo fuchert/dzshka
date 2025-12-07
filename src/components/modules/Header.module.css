@@ -1,0 +1,78 @@
+.header {
+  background: transparent;
+  padding: 30px 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.headerInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftNav {
+  display: flex;
+  gap: 32px;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.navLink:hover {
+  color: #8DD3BB;
+}
+
+
+
+.logoLink {
+  display: flex;
+  align-items: center;
+}
+
+
+
+.rightNav {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.loginBtn {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.loginBtn:hover {
+  color: #8DD3BB;
+}
+
+.signupBtn {
+  background: #fff;
+  color: #111;
+  padding: 10px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.signupBtn:hover {
+  background: #f0f0f0;
+  transform: translateY(-1px);
+}
