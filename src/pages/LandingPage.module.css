@@ -1,0 +1,43 @@
+.citiesSection {
+    padding: 0 40px;
+    max-width: 1440px;
+    margin: 80px auto;
+}
+
+.citiesHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+    margin-top: 300px; 
+    position: relative; 
+
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #666;
+    max-width: 600px;
+}
+
+.seeMoreBtn {
+    background: none;
+    border: 1px solid #8DD3BB;
+    color: #111;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.seeMoreBtn:hover {
+    background: #8DD3BB;
+}

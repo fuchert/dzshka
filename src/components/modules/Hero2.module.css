@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.heroSection {
+
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 24px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    position: relative;
+    color: #fff;
+    text-align: center;
+    margin: 30px;
+}
+
+
+.subTitle {
+    font-size: 45px;
+    font-weight: 300;
+    margin: 0;
+}
+
+.mainTitle {
+    font-size: 90px;
+    font-weight: 300;
+    margin: 10px 0;
+    text-transform: uppercase;
+    line-height: 1;
+    text-shadow: 0 4px 4px rgba(0,0,0,0.25);
+}
+
+.description {
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 0;
+}
+
+.searchCard {
+    background: #FFFFFF;
+    box-shadow: 0px 4px 16px rgba(141, 211, 187, 0.15);
+    border-radius: 16px;
+    padding: 16px 32px 48px;
+    
+    position: absolute;
+    bottom: -155px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1312px;
+    color: #111;
+}
+
+.tab img {
+    filter: invert(1); 
+}
+.tabs {
+    display: flex;
+    gap: 32px;
+    border-bottom: 1px solid #E7E7E7;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.tab {
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 0 10px 0;
+    color: #111;
+}
+
+.tab.active {
+    border-bottom: 4px solid #8DD3BB;
+}
+
+.inputsGrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.5fr 1.5fr;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.inputGroup {
+    border: 1px solid #79747E;
+    border-radius: 4px;
+    padding: 16px;
+    position: relative;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.inputGroup:hover {
+    border-color: #8DD3BB;
+}
+
+.inputGroup label {
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    background: white;
+    padding: 0 4px;
+    font-size: 14px;
+    color: #1C1B1F;
+}
+
+.inputGroup input, .selectInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-family: inherit;
+    color: #1C1B1F;
+}
+
+
+.cardFooter {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 24px;
+}
+
+.promoBtn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.showFlightsBtn {
+    background-color: #8DD3BB;
+    border: none;
+    border-radius: 4px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 200;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.2s;
+}
+
+.showFlightsBtn:hover {
+    background-color: #7bc0aa;
+}
